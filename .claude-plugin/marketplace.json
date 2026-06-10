@@ -1,0 +1,20 @@
+{
+  "name": "data-skills",
+  "owner": {
+    "name": "Juan Daza"
+  },
+  "metadata": {
+    "description": "Tested Agent Skills for common data engineering tasks",
+    "version": "0.0.1"
+  },
+  "plugins": [
+    {
+      "name": "data-ingestion",
+      "source": "./",
+      "description": "Data Ingestion and Raw Layer Best Practices",
+      "version": "0.0.1",
+      "strict": false,
+      "skills": ["./skills/data-ingestion"]
+    }
+  ]
+}
